@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Business Calculator</title>
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <script>
+
+        console.log("----Arithmetic Calculator----");
+
+        let first = parseFloat(prompt("Enter first number : "));
+        let second = parseFloat(prompt("Enter second number : "));
+
+        let addition = first + second;
+        let subtraction = first - second;
+        let multiplication = first * second;
+        let division = first / second;
+
+        console.log(`Addition of two numbers is :  ${addition}`);
+        console.log(`Subtraction of two numbers is :  ${subtraction}`);
+        console.log(`Multiplication of two numbers is :  ${multiplication}`);
+        console.log(`Division of two numbers is :  ${division}`);
+
+
+
+        console.log("----Swapping Program----");
+
+        let a = Number(prompt("Enter the value a : "));
+        let b = Number(prompt("Enter the value b : "));
+        console.log("Using third varible");
+        console.log(`Value of A is :${a}`);
+        console.log(`Value of B is :${b}`);
+
+        let temp = a;
+        a = b;
+        b = temp;
+        console.log("After swapping....");
+        console.log(`Value of A is :${a}`);
+        console.log(`Value of B is :${b}`);
+
+        console.log("----Grade Calculation----");
+
+        let student = prompt("Enter your name : ");
+        let marks = Number(prompt("Enter marks(out of 100) : "));
+        let grade = marks >= 90 ? "A+" :
+            marks >= 80 ? "A" :
+                marks >= 70 ? "B" :
+                    marks >= 60 ? "C" :
+                        marks >= 50 ? "D" :
+                            "Fail"
+
+        console.log(`Student :  ${student}`);
+        console.log(`Marks :   ${marks}`);
+        console.log(`Grade :   ${grade}`);
+
+
+        console.log("----Bill Calculation----");
+
+        let price = Number(prompt("Enter Item price : "));
+        let qty = Number(prompt("Enter Quantity : "));
+        let total = price * qty;
+        let discount = (total * 10) / 100;
+        let net = total - discount;
+
+        console.log(`Price =   ${price}`);
+        console.log(`Quantity =   ${qty}`);
+        console.log(`Total =   ${total}`);
+        console.log(`Discount (10%) =   ${discount}`);
+        console.log(`Net Amount =   ${net}`);
+
+
+        console.log("----Simple Interest----");
+        let principal = Number(prompt("Enter Principal Amount : "));
+        let rate = Number(prompt("Enter Rate of Interest : "));
+        let year = Number(prompt("Enter year : "));
+        let si = (principal * rate * year) / 100;
+
+        console.log(`Principal =   ${principal}`);
+        console.log(`Rate =   ${rate} %`);
+        console.log(`Year =   ${year} Years`);
+        console.log(`Simple Interest =  ${si}`);
+
+
+        console.log("----Employee Salary Calculation----");
+
+        let employee = prompt("Enter Name of Employee : ");
+        let salary = Number(prompt("Enter Salary : "));
+        let hra = salary * 10 / 100;
+        let da = salary * 5 / 100;
+        let grosssalary = salary + hra + da;
+
+        console.log(`Employee Name : ${employee}`);
+        console.log(`Employee salary : ${salary}`);
+        console.log(`HRA (10%) : ${hra}`);
+        console.log(`DA (5%) : ${da}`);
+        console.log(`Gross salary : ${grosssalary}`);
+
+    </script>
+</body>
+
+</html>
